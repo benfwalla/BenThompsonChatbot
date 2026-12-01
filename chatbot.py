@@ -26,7 +26,7 @@ APP_DESCRIPTION = f"""
 
 openai_client = OpenAI()
 with st.sidebar:
-    gpt_model = st.selectbox('Select a Model', ('gpt-3.5-turbo', 'gpt-4-turbo-preview'))
+    gpt_model = st.selectbox('Select a Model', ('gpt-5.6-terra', 'gpt-5.6-sol'))
     st.divider()
     with st.expander("What does this bot know?"):
         st.write(f"The bot knows about Ben Thompson, [Stratechery](https://stratechery.com/), and the {NUM_ARTICLES} most recent Stratechery articles. The oldest known article dates back to Nov 8, 2023. **It was last updated on {MOST_RECENT_ARTICLE_DATE}.**")

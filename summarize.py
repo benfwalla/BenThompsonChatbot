@@ -30,7 +30,7 @@ def summarize_article(article_title, markdown_content):
         section_content = section.page_content
         section_header = list(section.metadata.values())[-1]
         section_completion = openai_client.chat.completions.create(
-            model="gpt-3.5-turbo",
+            model="gpt-5.6-terra",
             messages=[
                 {"role": "system", "content": f"Summarize the following snippet of a Stratechery {article_type} in markdown. "
                                               f"Use 'Ben' when describing the author and his points in the third person. Do not use descriptive clauses like 'in the interview,'. "
@@ -43,7 +43,7 @@ def summarize_article(article_title, markdown_content):
 
     section_summaries = '\n'.join(section_summaries)
     article_completion = openai_client.chat.completions.create(
-        model="gpt-3.5-turbo",
+        model="gpt-5.6-terra",
         messages=[
             {"role": "system", "content": f"The following is a set of summaries from a Stratechery article split by its sections: {section_summaries} "
                                           f"Take these and place it in a packaged, paragraph summary about the article. "

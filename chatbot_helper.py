@@ -86,7 +86,7 @@ TOOLS = [
 
 
 @traceable(run_type="llm")
-def call_openai(messages, model="gpt-3.5-turbo"):
+def call_openai(messages, model="gpt-5.6-terra"):
     return openai_client.chat.completions.create(
         model=model,
         messages=messages,
@@ -197,6 +197,6 @@ if __name__ == '__main__':
         {'role': 'system', 'content': SYSTEM_MESSAGE}
     ]
 
-    print(create_chat_completion_with_rag("Who is Ben Thompson?", test_messages, 'gpt-3.5-turbo'))
-    print(create_chat_completion_with_rag("What does Ben think about the Apple Vision Pro?", test_messages, 'gpt-3.5-turbo'))
+    print(create_chat_completion_with_rag("Who is Ben Thompson?", test_messages, 'gpt-5.6-terra'))
+    print(create_chat_completion_with_rag("What does Ben think about the Apple Vision Pro?", test_messages, 'gpt-5.6-terra'))
     print(fetch_article_summaries(["Aggregator's AI Risk", "An Interview with Nat Friedman and Daniel Gross Reasoning About AI"]))
