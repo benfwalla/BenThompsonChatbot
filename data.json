@@ -1,5 +1,19 @@
 [
     {
+        "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+        "public_url": "https://stratechery.com/?p=21574",
+        "publish_date": "Mon, 07 Dec 2026 11:00:00 +0000",
+        "file_location": "./data/Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization.md",
+        "summary": "The article, \u201cEncryption and AI, Elliptic-Curve Cryptography, NSA Nationalization,\u201d introduces topics including encryption, artificial intelligence, elliptic-curve cryptography, recent cryptographic breakthroughs, and the changing role of the NSA, but the available excerpt does not contain Ben Thompson\u2019s substantive analysis, supporting evidence, or detailed conclusions on those subjects. Much of the material instead promotes Stratechery Plus, which offers paid newsletters, interviews, podcasts, and related content. The \u201cFrequently-Asked Questions\u201d section explains that podcast access is managed through Delivery Preferences and can be added through a personalized RSS feed after creating a Passport account; free accounts receive Weekly Articles through RSS, while subscribers also receive the Daily Update. Subscriptions and podcast access are intended for individual use, although occasional forwarding is permitted, and Stratechery offers team subscriptions, gift subscriptions, and annual-plan upgrades, with monthly subscribers receiving a prorated credit when upgrading for the unused portion of their term. Thompson states that Stratechery does not provide student discounts because its price is already below comparable analyst reports, while custom invoices are available only for annual subscribers."
+    },
+    {
+        "title": "Agent Questions",
+        "public_url": "https://stratechery.com/?p=21527",
+        "publish_date": "Fri, 04 Dec 2026 18:00:00 +0000",
+        "file_location": "./data/Agent Questions.md",
+        "summary": "In \u201cAgent Questions,\u201d Ben Thompson argues that prevailing definitions and metrics for agentic commerce are too narrow to capture the potentially transformative ways AI agents could alter consumer behavior. \u201cSharp Tech\u201d explores skepticism from analysts, institutions, and listeners about whether agentic commerce will become a meaningful category, while contrasting that uncertainty with Ben\u2019s earlier discussion of Apple\u2019s advertising-policy language. His interview with Amazon Web Services CEO Matt Garman covered much of Amazon\u2019s agentic-infrastructure strategy, and his subsequent Ergo update argues that Amazon Web Services\u2019 open-weights Ergo model completes a coherent approach spanning models, infrastructure, and agent containment; Amazon Web Services is seeking to apply its proven compute-scale playbook even if serving compute becomes commoditized. Finally, \u201cSharp China\u201d examines continuing Chinese Communist Party purges, economic weakness, bureaucratic paralysis, and anti-corruption efforts in comparison with Mao-era practices, alongside U.S. political and policy turmoil over chip controls, including NVIDIA CEO Jensen Huang\u2019s role in the debate; tighter restrictions, Ben suggests, could slow Chinese artificial-intelligence development while provoking further Chinese policy escalation."
+    },
+    {
         "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
         "public_url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
         "publish_date": "Fri, 04 Dec 2026 11:34:51 +0000",
