@@ -1,5 +1,12 @@
 [
     {
+        "title": "Apple, Apps, and AI",
+        "public_url": "https://stratechery.com/2026/apple-apps-and-ai/",
+        "publish_date": "Fri, 11 Dec 2026 18:00:00 +0000",
+        "file_location": "./data/Apple, Apps, and AI.md",
+        "summary": "In \u201cApple, Apps, and AI,\u201d Ben Thompson considers how agentic AI could reshape or bypass the iOS app model, potentially exposing Apple\u2019s strategic myopia, while also highlighting his conversation with Mark Gurman about Apple\u2019s history and future direction. In \u201cChina, Chips, and AI,\u201d he warns that stronger U.S. restrictions on China\u2019s access to advanced chips, chipmaking tools, and AI-model techniques could seriously impair China\u2019s technology ambitions even as they heighten geopolitical instability. In \u201cCryptography, AI, and Bitcoin,\u201d Thompson examines concerns raised by bitcoin-market turmoil and the interaction of cryptography and AI, stressing that key facts are still not publicly known. Finally, in \u201cAI and Entrepreneurship,\u201d a Stripe-sponsored discussion argues that AI agents can enable more one-person businesses by broadening what a single entrepreneur can do and increasing the revenue potential of solopreneurs."
+    },
+    {
         "title": "Sharp Tech on Video: Apple\u2019s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
         "public_url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
         "publish_date": "Fri, 11 Dec 2026 11:00:00 +0000",
