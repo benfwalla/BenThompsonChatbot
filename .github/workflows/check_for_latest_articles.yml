@@ -21,7 +21,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install requests python-dotenv feedparser chromadb langchain-text-splitters openai
+          pip install requests python-dotenv feedparser chromadb tokenizers==0.23.3 langchain-text-splitters openai
 
       - name: Run data.py
         id: script
