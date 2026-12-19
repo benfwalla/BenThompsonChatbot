@@ -1,5 +1,6 @@
 requests
 chromadb
+tokenizers==0.23.3
 feedparser
 langchain
 langchain-text-splitters
