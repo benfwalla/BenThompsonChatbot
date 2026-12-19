@@ -72,8 +72,7 @@ TOOLS = [
                   "articles": {
                     "type": "array",
                     "items": {
-                        "type": "string",
-                        "enum": ARTICLE_TITLES
+                        "type": "string"
                     },
                     "description": "A list of articles you think is most relevant to the given query from your system message. Provide no more than the top 3 most likely and recent (e.g. ['Aggregator's AI Risk', 'An Interview with Nat Friedman and Daniel Gross Reasoning About AI']).",
                   }
@@ -90,7 +89,8 @@ def call_openai(messages, model="gpt-5.6-terra"):
     return openai_client.chat.completions.create(
         model=model,
         messages=messages,
-        tools=TOOLS
+        tools=TOOLS,
+        parallel_tool_calls=False,
     )
 
 
@@ -99,14 +99,26 @@ def fetch_article_summaries(articles_to_summarize, json_file_name='data.json'):
     with open(json_file_name, 'r') as file:
         articles = json.load(file)
 
+    if not isinstance(articles_to_summarize, list):
+        return []
+
+    by_title = {article["title"]: article for article in articles}
     summaries = []
+    seen = set()
     for article_title in articles_to_summarize:
-        article_dict = next(item for item in articles if item["title"] == article_title)
+        if not isinstance(article_title, str) or article_title in seen:
+            continue
+        article_dict = by_title.get(article_title)
+        if article_dict is None:
+            continue
+        seen.add(article_title)
         summaries.append({
             "title": article_title,
             "summary": article_dict["summary"],
             "url": article_dict["public_url"]
         })
+        if len(summaries) == 3:
+            break
 
     return summaries
 
@@ -158,17 +170,18 @@ def combine_summaries_and_chunks(summaries, chunks):
 def create_chat_completion_with_rag(query_text, message_chain, openai_model):
     message_chain.append({"role": "user", "content": query_text})
 
-    completion = call_openai(message_chain)
+    completion = call_openai(message_chain, model=openai_model)
     response_message = completion.choices[0].message
     tool_calls = response_message.tool_calls
     print("\n\n")
     print(tool_calls)
     if tool_calls and tool_calls[0].function.name == "fetch_article_chunks_for_rag":
-        if 'articles' in tool_calls[0].function.arguments:
-            article_titles = json.loads(tool_calls[0].function.arguments)['articles']
-            article_summaries = fetch_article_summaries(article_titles)
-        else:
-            article_summaries = []
+        try:
+            arguments = json.loads(tool_calls[0].function.arguments)
+        except (TypeError, ValueError):
+            arguments = {}
+        article_titles = arguments.get('articles', []) if isinstance(arguments, dict) else []
+        article_summaries = fetch_article_summaries(article_titles)
 
         article_chunks = fetch_article_chunks_from_query_search(query_text)
         combined_content = combine_summaries_and_chunks(article_summaries, article_chunks)
